@@ -34,7 +34,7 @@ export default function PhoneCard({ phone }: PhoneCardProps) {
           </div>
         </div>
 
-        <div className="grid grid-cols-2 gap-2 my-3 text-xs">
+        {/* <div className="grid grid-cols-2 gap-2 my-3 text-xs">
           <div className="bg-gray-50 px-2 py-1.5 rounded">
             <span className="text-gray-600">RAM:</span>
             <span className="font-medium text-gray-900 ml-1">{phone['RAM']}</span>
@@ -61,16 +61,18 @@ export default function PhoneCard({ phone }: PhoneCardProps) {
               <span className="font-medium">Battery:</span> {phone['Battery Capacity']}
             </p>
           )}
-        </div>
+        </div> */}
 
         <div className="flex items-center justify-between pt-3 border-t border-gray-100">
           <p className="text-2xl font-bold text-gray-900">₹{price.toLocaleString('en-IN')}</p>
+          <span>
           <button
             onClick={handleViewDetails}
             className="px-4 py-2 bg-blue-600 text-white text-sm font-medium rounded-lg hover:bg-blue-700 transition-colors"
           >
             View Details
           </button>
+          </span>
         </div>
       </div>
     </div>
